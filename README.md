@@ -1,3 +1,5 @@
+<p align="center"><img src="Banner.png" alt="Atik Hasan" width="100%" /></p>
+
 # Hi, I'm Atik Hasan
 
 **Junior Frontend Developer · Rangpur, Bangladesh**
